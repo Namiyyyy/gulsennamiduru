@@ -119,6 +119,62 @@ body {
     padding: 0;
 }
 
+.works-mediums {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.28rem;
+    margin: 0;
+    padding: 0.55rem 0 0;
+    font-family: var(--site-header-font);
+    font-size: var(--site-header-size);
+    line-height: var(--site-header-line);
+    text-align: left;
+}
+
+.works-medium {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    color: var(--text);
+    cursor: pointer;
+    text-align: left;
+}
+
+.works-medium:hover,
+.works-medium:focus-visible {
+    opacity: 0.55;
+}
+
+.works-medium:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 2px;
+}
+
+.works-medium.is-active {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+    opacity: 1;
+}
+
+.ebe-sublink {
+    display: block;
+    margin-top: 0.55rem;
+}
+
+#ebe-sobe.is-medium-dim,
+#ebe-sobe.is-medium-dim .landing-nav-link {
+    color: #111111;
+}
+
+.landing-works .portfolio-index li.is-medium-dim,
+.landing-works .portfolio-index li.is-medium-dim .portfolio-index-link,
+.landing-works .portfolio-index li.is-medium-dim .portfolio-index-lead {
+    color: #111111;
+}
+
 .index-column {
     width: 100%;
     padding: 0;
@@ -132,7 +188,7 @@ body {
 .landing-works .portfolio-index li {
     font-family: var(--site-header-font);
     font-size: var(--site-work-title-size);
-    font-weight: 600;
+    font-weight: 400;
     letter-spacing: -0.02em;
     line-height: var(--site-work-title-line);
     margin-bottom: 0;
@@ -157,6 +213,9 @@ body {
     grid-column: 1 / -1;
     padding: 0;
     color: inherit;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 400;
+    font-style: italic;
     text-decoration: none;
     cursor: pointer;
     transition: opacity 0.2s;
@@ -215,9 +274,10 @@ body {
 }
 
 .project-page-hero-title {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-family: "IBM Plex Sans", sans-serif;
     font-size: var(--project-page-title-size);
-    font-weight: 700;
+    font-weight: 400;
+    font-style: italic;
     letter-spacing: -0.03em;
     line-height: 0.98;
     margin: 0;
@@ -459,6 +519,19 @@ body {
     width: 100%;
     aspect-ratio: 2 / 1;
     max-height: min(72vw, 640px);
+}
+
+/* Keep each side in its column when the spine is taken out of the grid. */
+.project-wire-book-slot .book-view .book-spread .book-page-left {
+    grid-column: 1;
+}
+
+.project-wire-book-slot .book-view .book-spread .book-spine {
+    grid-column: 2;
+}
+
+.project-wire-book-slot .book-view .book-spread .book-page-right {
+    grid-column: 3;
 }
 
 /* Vacant half keeps spread size; visible page matches two-up scale */
@@ -894,11 +967,6 @@ body {
     font-weight: 600;
     letter-spacing: 0.01em;
     line-height: var(--site-header-line);
-}
-
-.about-section .about-section-attribution {
-    margin-top: 0;
-    margin-bottom: 2em;
 }
 
 .about-section .project-section-text-col .project-full-description .project-body-paragraph,

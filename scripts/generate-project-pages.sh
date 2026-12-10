@@ -2,9 +2,10 @@
 # Regenerate per-project pages at /{slug}/index.html from portfolio slugs in index.js.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-ASSET_V="${ASSET_V:-202610272100}"
+ASSET_V="${ASSET_V:-202612091610}"
 
 slugs=(
+  a-place-a-trace-and-a-line
   urban-ecotons-making-of-a-shoreline
   voices-of-leopoldplatz
   pirate-pedagogies
@@ -16,7 +17,8 @@ slugs=(
 )
 
 titles=(
-  "Urban Ecotons: Making Of A Shoreline"
+  "A Place, A Trace, And A Line"
+  "Making Of A Shoreline"
   "Voices of Leopoldplatz"
   "Pirate Pedagogies"
   "Sylwester Stalker"
@@ -38,6 +40,9 @@ render_page() {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>${title} — Gülsen Namıduru</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../index/index.css?v=${ASSET_V}">
 </head>
 <body>
@@ -53,8 +58,9 @@ render_page() {
                 <div class="landing-top-bar__col">
                     <a href="../index.html#works-landing" class="landing-nav-link">Works</a>
                 </div>
-                <div class="landing-top-bar__col">
+                <div class="landing-top-bar__col" id="ebe-sobe">
                     <a href="https://ebesobekollektiv.com" target="_blank" rel="noopener noreferrer" class="landing-nav-link landing-nav-link--external">EBE SOBE</a><span class="landing-ext-arrow" aria-hidden="true">↗</span>
+                    <a href="../pirate-pedagogies/" class="landing-nav-link ebe-sublink">Pirate Pedagogies</a>
                 </div>
                 <div class="landing-top-bar__col landing-top-bar__col--contact">
                     <a href="mailto:namidurugg@gmail.com" class="landing-nav-link">Email</a><span class="landing-top-bar__sep">, </span><a href="https://www.instagram.com/gnamiduru/?hl=en" target="_blank" rel="noopener noreferrer" class="landing-nav-link landing-nav-link--external">Instagram</a><span class="landing-ext-arrow" aria-hidden="true">↗</span>

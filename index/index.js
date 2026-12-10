@@ -3,21 +3,44 @@ const portfolioData = {
     title: "Gülsen Namıduru",
     projects: [
         {
+            id: 9,
+            slug: "a-place-a-trace-and-a-line",
+            title: "08 - A Place, A Trace, And A Line",
+            workItem: "A Place, A Trace, And A Line",
+            sectionTitle: "A Place, a Trace, and a Line\n2026\nVideo work\n16:9 aspect ratio\nFour chapters",
+            year: "",
+            category: "video",
+            medium: "video",
+            listMedium: "audiovisual works",
+            shortDescription:
+                "The opening chapter of A Place, a Trace, and a Line: What Can a Line Achieve?",
+            fullDescription:
+                "The opening chapter of A Place, a Trace, and a Line: What Can a Line Achieve? approaches the line as a cosmology, a way of making and perceiving space.\n\nComposed through a collage of fragments from Paul Klee and Tim Ingold, stitched together by Gülsen Namıduru, the voiceover brings different ways of thinking about life, lines and traces into conversation. The video marks the first act of a project exploring how we perceive and negotiate the rules and realities of the world through games and play, where movement, gesture and aesthetic experience become forms of knowing that extend beyond language.",
+            images: [],
+            vimeoId: "1253868333", // https://vimeo.com/1253868333
+            credits: [
+                "Edited by Gülsen Namıduru",
+                "Score by Pierre-Hugues Hadacek"
+            ],
+            credentials: ""
+        },
+        {
             id: 8,
             slug: "urban-ecotons-making-of-a-shoreline",
-            title: "07 - Urban Ecotons: Making Of A Shoreline",
-            workItem: "Urban Ecotons: Making Of A Shoreline",
-            sectionTitle: "Urban Ecotons: Making Of A Shoreline",
+            title: "07 - Making Of A Shoreline",
+            workItem: "Making Of A Shoreline",
+            sectionTitle: "Making Of A Shoreline",
             year: "",
             category: "photography",
             medium: "photography",
+            listMedium: "photography",
             shortDescription:
                 "A photography series focusing on how a line from a distance, a shoreline, spatialises.",
             fullDescription:
                 "A photography series focusing on how a line from a distance, a shoreline, spatialises.",
             images: [],
             pdf: "",
-            bookLayoutMode: "page",
+            bookLayoutMode: "spread",
             pdfImages: [
                 "img/urban_ecotons/pages/strip-show-page-01.jpg",
                 "img/urban_ecotons/pages/strip-show-page-02.jpg",
@@ -45,13 +68,38 @@ const portfolioData = {
                 "img/urban_ecotons/pages/strip-show-page-24.jpg",
                 "img/urban_ecotons/pages/strip-show-page-25.jpg",
                 "img/urban_ecotons/pages/strip-show-page-26.jpg",
-                "img/urban_ecotons/pages/strip-show-page-27.jpg"
+                "img/urban_ecotons/pages/strip-show-page-27.jpg",
+                "img/urban_ecotons/pages/strip-show-page-28.jpg",
+                "img/urban_ecotons/pages/strip-show-page-29.jpg",
+                "img/urban_ecotons/pages/strip-show-page-30.jpg",
+                "img/urban_ecotons/pages/strip-show-page-31.jpg",
+                "img/urban_ecotons/pages/strip-show-page-32.jpg",
+                "img/urban_ecotons/pages/strip-show-page-33.jpg",
+                "img/urban_ecotons/pages/strip-show-page-34.jpg",
+                "img/urban_ecotons/pages/strip-show-page-35.jpg",
+                "img/urban_ecotons/pages/strip-show-page-36.jpg",
+                "img/urban_ecotons/pages/strip-show-page-37.jpg",
+                "img/urban_ecotons/pages/strip-show-page-38.jpg",
+                "img/urban_ecotons/pages/strip-show-page-39.jpg",
+                "img/urban_ecotons/pages/strip-show-page-40.jpg",
+                "img/urban_ecotons/pages/strip-show-page-41.jpg",
+                "img/urban_ecotons/pages/strip-show-page-42.jpg",
+                "img/urban_ecotons/pages/strip-show-page-43.jpg",
+                "img/urban_ecotons/pages/strip-show-page-44.jpg",
+                "img/urban_ecotons/pages/strip-show-page-45.jpg",
+                "img/urban_ecotons/pages/strip-show-page-46.jpg",
+                "img/urban_ecotons/pages/strip-show-page-47.jpg",
+                "img/urban_ecotons/pages/strip-show-page-48.jpg",
+                "img/urban_ecotons/pages/strip-show-page-49.jpg",
+                "img/urban_ecotons/pages/strip-show-page-50.jpg",
+                "img/urban_ecotons/pages/strip-show-page-51.jpg"
             ],
             credentials: ""
         },
         {
             id: 7,
             slug: "voices-of-leopoldplatz",
+            hidden: true,
             title: "06 - Voices of Leopoldplatz",
             workItem: "Voices of Leopoldplatz",
             sectionTitle:
@@ -59,6 +107,7 @@ const portfolioData = {
             year: "2026",
             category: "video",
             medium: "video",
+            listMedium: "audiovisual works",
             // ========== PROJECT DESCRIPTION START ==========
             shortDescription: "A collaborative audiovisual composition produced as part of the Pirate Pedagogies project by EBE SOBE Collective.",
             fullDescription:
@@ -81,6 +130,7 @@ const portfolioData = {
         {
             id: 6,
             slug: "pirate-pedagogies",
+            omitFromIndex: true,
             title: "05 - Pirate Pedagogies",
             workItem: "Pirate Pedagogies",
             sectionTitle:
@@ -88,6 +138,7 @@ const portfolioData = {
             year: "2025",
             category: "art in public space",
             medium: "art in public space",
+            listMedium: "",
             // ========== PROJECT DESCRIPTION START ==========
             shortDescription:
                 "An ongoing site-analysis format exploring how a place can be read through texture, sound, and movement.",
@@ -116,18 +167,17 @@ const portfolioData = {
             year: "2025",
             category: "video",
             medium: "video",
+            listMedium: "audiovisual works",
             // ========== PROJECT DESCRIPTION START ==========
             workItem: "Sylwester Stalker",
-            sectionTitle:
-                'Sylwester Stalker, 2025\n\nLive audiovisual performance, 2 mins, performed at Alte Feuerwache Tempelhof. Dimensions variable.\n\nAn audiovisual composition produced for Fugue States, shown with 4 other video works. For the link to the full video, contact the artist',
-            shortDescription: "A live visual performance accompanied Fugues States' performance for Radial System.",
+            sectionTitle: "Sylwester Stalker, 2025\n\nAudiovisual composition.",
+            shortDescription:
+                "An audiovisual composition assembled from found footage, news images and recordings made during Berlin's New Year's Eve celebrations.",
             fullDescription:
-                'Sylwester Stalker is a video work bringing together found footage, news and video recordings made by the artist during new years eve celebrations in Berlin. The work recreates the anxiety and excitement melting in each other during these firework performances. The video accompanies the field recordings of Sophia Wind collected in these performances.',
+                "Sylwester Stalker is an audiovisual composition assembled from found footage, news images and recordings made by Gülsen Namıduru during Berlin's New Year's Eve celebrations. Moving between urban anxiety, uncanny encounters and collective excitement, the video pieces together a restless narrative from fragmented moments encountered while wandering through the city.\n\nThrough fragmented imagery and disorienting camera movements, the work follows people, fireworks and street movements, capturing the uneasy coexistence of celebration and threat in the city's public spaces.",
             // ========== PROJECT DESCRIPTION END ==========
             images: [],
-            // Add numeric Vimeo video id when ready; until then the 16:9 placeholder matches Voices layout.
-            vimeoId: "",
-            videoPlaceholder: true,
+            vimeoId: "1213422654", // https://vimeo.com/1213422654
             headerCode: "video · performance",
             credentials: "Credits\nVideo Installation: Gülsen Namıduru\nLive performance: Fugue States\n\nFugues States. 'Sylwester Stalker.' Produced by Gülsen Namıduru, Alte Feuerwache Tempelhof, Berlin, September 2025"
         },
@@ -142,6 +192,7 @@ const portfolioData = {
             year: '2026',
             category: 'zine',
             medium: 'zine',
+            listMedium: 'other research',
             shortDescription: '',
             fullDescription: '',
             images: [],
@@ -159,6 +210,7 @@ const portfolioData = {
             year: "2023 - 25",
             category: "photography",
             medium: "photography",
+            listMedium: "photography",
             // ========== PROJECT DESCRIPTION START ==========
             shortDescription: "A photographical research on rubbish and urban exclusion.",
             fullDescription:
@@ -183,6 +235,7 @@ const portfolioData = {
             year: "2024 - ongoing",
             category: "photography",
             medium: "photography",
+            listMedium: "photography",
             // ========== PROJECT DESCRIPTION START ==========
             shortDescription: "a photography series focusing on the naval objects framing sky.",
             fullDescription:
@@ -213,6 +266,7 @@ const portfolioData = {
             year: "2022",
             category: "drawing",
             medium: "drawing",
+            listMedium: "other research",
             // ========== PROJECT DESCRIPTION START ==========
             shortDescription: "An attempt to understand and map the affective symbolism of geometry.",
             fullDescription:
@@ -490,10 +544,35 @@ function boldWorkTitleInText(block, project) {
         .join('');
 }
 
+function initWorksMediums() {
+    const buttons = document.querySelectorAll('.works-medium');
+    if (!buttons.length || !portfolioIndex) return;
+
+    function applyMedium(medium) {
+        buttons.forEach(function (btn) {
+            const on = !!medium && btn.dataset.medium === medium;
+            btn.classList.toggle('is-active', on);
+            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        portfolioIndex.querySelectorAll('li').forEach(function (li) {
+            const dim = !!medium && li.dataset.listMedium !== medium;
+            li.classList.toggle('is-medium-dim', dim);
+        });
+    }
+
+    buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            const active = document.querySelector('.works-medium.is-active');
+            applyMedium(active === btn ? '' : btn.dataset.medium);
+        });
+    });
+}
+
 // Initialize portfolio index
 function initializeIndex() {
     if (!portfolioIndex) return;
     visibleProjects().forEach((project) => {
+        if (project.omitFromIndex) return;
         const li = document.createElement('li');
         const row = document.createElement('div');
         row.className = 'portfolio-index-row';
@@ -504,6 +583,7 @@ function initializeIndex() {
         li.dataset.projectId = project.id;
         li.dataset.category = project.category.toLowerCase();
         li.dataset.medium = project.medium ? project.medium.toLowerCase() : '';
+        li.dataset.listMedium = project.listMedium ? String(project.listMedium) : '';
         row.appendChild(link);
         const shortLine =
             project.shortDescription != null ? String(project.shortDescription).trim() : '';
@@ -589,7 +669,7 @@ function createProjectSectionElement(project) {
     return article;
 }
 
-/** spread: cover/last solo + interior pairs; page: one page per step (left slot). */
+/** spread: cover alone, then pairs through the last page; page: one page per step. */
 function buildBookSpreadsFromPaths(imagePaths, layoutMode) {
     const paths = (imagePaths || []).filter(function (p) {
         return p && String(p).trim();
@@ -600,11 +680,12 @@ function buildBookSpreadsFromPaths(imagePaths, layoutMode) {
             return [p, null];
         });
     }
-    const spreads = [[paths[0], null]];
+    if (paths.length === 1) return [[null, paths[0]]];
+
+    const spreads = [[null, paths[0]]];
     let i = 1;
     while (i < paths.length) {
-        const remaining = paths.length - i;
-        if (remaining === 1) {
+        if (i === paths.length - 1) {
             spreads.push([paths[i], null]);
             break;
         }
@@ -1862,6 +1943,7 @@ document.addEventListener('DOMContentLoaded', () => {
     resetToLandingOnReload();
     initializeSingleProjectPage();
     if (portfolioIndex) initializeIndex();
+    initWorksMediums();
     if (projectSectionsEl && projectSectionsEl.dataset.pageMode !== 'single') {
         initializeProjectSections();
     }

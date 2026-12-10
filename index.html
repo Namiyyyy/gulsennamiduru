@@ -4,7 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gülsen Namıduru</title>
-    <link rel="stylesheet" href="index/index.css?v=202610272100">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index/index.css?v=202612091630">
 </head>
 <body>
     <div class="container">
@@ -16,9 +19,15 @@
                 </div>
                 <div class="landing-top-bar__col">
                     <a href="#works-landing" class="landing-nav-link" id="observer-link">Works</a>
+                    <div class="works-mediums" role="toolbar" aria-label="Mediums">
+                        <button type="button" class="works-medium" data-medium="audiovisual works" aria-pressed="false">audiovisual works</button>
+                        <button type="button" class="works-medium" data-medium="photography" aria-pressed="false">photography</button>
+                        <button type="button" class="works-medium" data-medium="other research" aria-pressed="false">other research</button>
+                    </div>
                 </div>
-                <div class="landing-top-bar__col">
+                <div class="landing-top-bar__col" id="ebe-sobe">
                     <a href="https://ebesobekollektiv.com" target="_blank" rel="noopener noreferrer" class="landing-nav-link landing-nav-link--external">EBE SOBE</a><span class="landing-ext-arrow" aria-hidden="true">↗</span>
+                    <a href="pirate-pedagogies/" class="landing-nav-link ebe-sublink">Pirate Pedagogies</a>
                 </div>
                 <div class="landing-top-bar__col landing-top-bar__col--contact">
                     <a href="mailto:namidurugg@gmail.com" class="landing-nav-link">Email</a><span class="landing-top-bar__sep">, </span><a href="https://www.instagram.com/gnamiduru/?hl=en" target="_blank" rel="noopener noreferrer" class="landing-nav-link landing-nav-link--external">Instagram</a><span class="landing-ext-arrow" aria-hidden="true">↗</span>
@@ -49,17 +58,16 @@
                         <div class="about-section-visual">
                             <img
                                 class="about-section-image"
-                                src="img/about/Dugum.png"
-                                alt=""
-                                width="380"
+                                src="img/about/portrait.jpg"
+                                alt="Gülsen Namıduru"
+                                width="990"
+                                height="1024"
                                 loading="lazy"
                                 decoding="async"
                             />
                         </div>
                         <div class="project-section-text-col about-section-text">
                             <div class="popup-text project-full-description">
-                                <p class="project-body-paragraph">“One becomes the place they live in.”</p>
-                                <p class="project-body-paragraph about-section-attribution">— Edip Cansever</p>
                                 <p class="project-body-paragraph">Working across photography, audiovisual works, and situated workshops, Gülsen Namıduru explores how people and their conditions of life become perceptible through space. Her work considers how inner states, emotions, and desires take form in spatial arrangements and atmospheres, becoming legible through people’s presence, movement, and the traces they leave behind.</p>
                                 <p class="project-body-paragraph">Drawn to urban edges and transitional spaces, she attends to places saturated with objects, activities, and social conditions, where affects take material form, as well as to spaces emptied out, where absence becomes perceptible. These encounters often evoke unease or estrangement.</p>
                                 <p class="project-body-paragraph">Her practice begins with a game of proximity: looking from near and far, moving between intimacy and distance. This tension reflects a human obsession to uncover what lies beyond the visible while remaining at a safe remove. Through zooming, framing, and stripping images of information, she creates compositions that withhold as much as they reveal. Negative space becomes an active element, while the frame marks both the limits of what can be known and the possibility of what remains unknown. Informed by literature and ethnography, her work moves between media, translating spatial encounters into images, sounds, and collective situations.</p>
@@ -169,7 +177,7 @@
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-    <script src="index/index.js?v=202610272100"></script>
+    <script src="index/index.js?v=202612091630"></script>
 </body>
 </html>
 
